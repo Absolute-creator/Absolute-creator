@@ -1,11 +1,11 @@
 
 
 <p align="center">
-  <a href="https://github.com/festW099?tab=repositories"><img src="assets/repositories.png" width="147" alt="Repositories"></a>
+  <a href="https://github.com/festW099?tab=repositories"><img src="https://img.shields.io/badge/Repositories-161616?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories"></a>
   &nbsp;
-  <a href="https://t.me/oooohioooooo"><img src="assets/telegram.png" width="130" alt="Telegram"></a>
+  <a href="https://t.me/oooohioooooo"><img src="https://img.shields.io/badge/Telegram-161616?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram"></a>
   &nbsp;
-  <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="assets/website.png" width="115" alt="Website"></a>
+  <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://img.shields.io/badge/Website-161616?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Website"></a>
 </p>
 
 <p align="center">
